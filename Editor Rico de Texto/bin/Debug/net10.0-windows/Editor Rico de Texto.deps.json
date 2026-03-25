@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Editor Rico de Texto/1.0.0": {
+        "runtime": {
+          "Editor Rico de Texto.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Editor Rico de Texto/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Editor Rico de Texto", "Editor Rico de Texto.csproj", "{5956CB63-417A-0DC9-F80E-71F228F2862B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5956CB63-417A-0DC9-F80E-71F228F2862B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5956CB63-417A-0DC9-F80E-71F228F2862B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5956CB63-417A-0DC9-F80E-71F228F2862B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5956CB63-417A-0DC9-F80E-71F228F2862B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {231741E4-ED8C-4D1E-8870-9726049742C9}
+	EndGlobalSection
+EndGlobal

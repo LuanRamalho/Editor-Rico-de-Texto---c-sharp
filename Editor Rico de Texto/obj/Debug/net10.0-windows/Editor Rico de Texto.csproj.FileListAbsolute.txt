@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\bin\Debug\net10.0-windows\Editor Rico de Texto.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\bin\Debug\net10.0-windows\Editor Rico de Texto.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\bin\Debug\net10.0-windows\Editor Rico de Texto.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\bin\Debug\net10.0-windows\Editor Rico de Texto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\bin\Debug\net10.0-windows\Editor Rico de Texto.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\refint\Editor Rico de Texto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\Editor Rico de Texto.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Editor Rico de Texto\obj\Debug\net10.0-windows\ref\Editor Rico de Texto.dll
